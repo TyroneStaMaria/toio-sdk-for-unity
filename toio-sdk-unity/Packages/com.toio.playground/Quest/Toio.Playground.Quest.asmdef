@@ -1,0 +1,28 @@
+{
+    "name": "Toio.Playground.Quest",
+    "rootNamespace": "toio.Playground",
+    "references": [
+        "Toio.Playground",
+        "Oculus.VR",
+        "meta.xr.mrutilitykit"
+    ],
+    "includePlatforms": [
+        "Android"
+    ],
+    "defineConstraints": [
+        "TOIO_META_CORE",
+        "TOIO_META_MRUK"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.core",
+            "expression": "210.0.0",
+            "define": "TOIO_META_CORE"
+        },
+        {
+            "name": "com.meta.xr.mrutilitykit",
+            "expression": "210.0.0",
+            "define": "TOIO_META_MRUK"
+        }
+    ]
+}
