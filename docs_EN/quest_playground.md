@@ -46,6 +46,17 @@ If you move the mat, choose **Align board** and repeat alignment. The printed QR
 | **Record / Save** | Capture mat coordinates, heading, tracking and button states at 10 Hz plus button transitions. Each recording gets a timestamped JSON file in `Application.persistentDataPath`. |
 | **Replay** | Disconnect the cubes and play the last session as visual motion. Choose **Connect** to drive again. **Live Inspector → Open JSON** loads older recordings. Keep the same actor order and mat profile because recordings use the role index and mat dots. |
 
+### Bring a Quest recording into Unity
+
+Save the recording, reconnect the headset over USB and authorize debugging. List the files in [Unity's Android data folder](https://docs.unity.com/en-us/engine/6000.3/script-reference/unityengine/application/persistentdatapath), then replace `FILENAME.json` with the saved name in the [adb pull command](https://developer.android.com/tools/adb#copyfiles).
+
+```sh
+adb shell ls /sdcard/Android/data/com.toio.research.playground/files/
+adb pull /sdcard/Android/data/com.toio.research.playground/files/FILENAME.json .
+```
+
+Open the matching scene in Play Mode. Choose **Tools → toio → Live Inspector → Open JSON**, select the downloaded file and press **Replay**.
+
 ## Adapt the scene
 
 Choose **Board → Example path** in the Hierarchy and drag its numbered points in Scene view. Use **Add point**, **Remove last** and **Loop** in the Inspector. Move **Checkpoint** to change the goal. Connect its `ToioTrigger.onEnter` event to your own response. Distances in the scene use meters.
