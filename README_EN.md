@@ -2,6 +2,8 @@
 
 > **Switch Language:**　[`日本語`](README.md)　|　`English`
 
+**Research playground** — Open the [Playground scene](toio-sdk-unity/Assets/ToioPlayground/Playground.unity) and press Play to drive two simulated cubes. See the [standalone Quest 3 / 3S guide](docs_EN/quest_playground.md) for Bluetooth, mat alignment and recording.
+
 ## Overview
 
 **toio SDK for Unity** is a Software Development Kit for controlling toio™ Core Cube (hereafter referred to as Cubes) in Unity.

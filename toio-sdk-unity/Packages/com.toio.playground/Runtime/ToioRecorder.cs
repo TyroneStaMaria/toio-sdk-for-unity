@@ -30,6 +30,7 @@ namespace toio.Playground
 
         Recording recording;
         ToioActor[] actors;
+        readonly List<Renderer> hiddenBodies = new();
         bool[] pressed;
         double started;
         float nextSample;
@@ -103,6 +104,17 @@ namespace toio.Playground
             }
 
             manager.Disconnect();
+            // Keep the simulated mat, but show only the recorded actors above it.
+            if (manager.simulationRoot)
+            {
+                foreach (var cube in manager.simulationRoot.GetComponentsInChildren<Simulator.CubeSimulator>())
+                foreach (var body in cube.GetComponentsInChildren<Renderer>())
+                {
+                    if (body.forceRenderingOff) continue;
+                    body.forceRenderingOff = true;
+                    hiddenBodies.Add(body);
+                }
+            }
             actors = (ToioActor[])manager.actors.Clone();
             started = Time.unscaledTimeAsDouble;
             cursor = 0;
@@ -139,6 +151,9 @@ namespace toio.Playground
         {
             if (!IsReplaying) return;
             IsReplaying = false;
+            foreach (var body in hiddenBodies)
+                if (body) body.forceRenderingOff = false;
+            hiddenBodies.Clear();
             foreach (var actor in actors)
                 if (actor) actor.EndReplay();
             recording = null;

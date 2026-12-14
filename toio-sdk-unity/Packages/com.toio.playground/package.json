@@ -1,0 +1,11 @@
+{
+  "name": "com.toio.playground",
+  "version": "0.1.0",
+  "displayName": "toio Playground",
+  "description": "Tabletop cube control, simulation and optional Quest mixed reality. Requires the toio SDK for Unity and UniTask in the host project.",
+  "unity": "6000.3",
+  "dependencies": {
+    "com.unity.inputsystem": "1.19.0",
+    "com.unity.ugui": "2.0.0"
+  }
+}

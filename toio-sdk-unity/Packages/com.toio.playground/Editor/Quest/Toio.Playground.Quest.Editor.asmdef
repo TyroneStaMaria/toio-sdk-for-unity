@@ -1,0 +1,19 @@
+{
+  "name": "Toio.Playground.Quest.Editor",
+  "rootNamespace": "toio.Playground.Editor",
+  "includePlatforms": ["Editor"],
+  "references": [
+    "Toio.Playground",
+    "Toio.Playground.Editor",
+    "Oculus.VR.Editor",
+    "Unity.XR.Management",
+    "Unity.XR.Management.Editor",
+    "Unity.XR.OpenXR",
+    "Unity.XR.OpenXR.Editor"
+  ],
+  "defineConstraints": ["TOIO_OPENXR", "TOIO_MRUK"],
+  "versionDefines": [
+    { "name": "com.unity.xr.openxr", "expression": "1.16.0", "define": "TOIO_OPENXR" },
+    { "name": "com.meta.xr.mrutilitykit", "expression": "210.0.0", "define": "TOIO_MRUK" }
+  ]
+}

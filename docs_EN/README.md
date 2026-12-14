@@ -1,5 +1,7 @@
 # toio SDK for Unity Documentation
 
+Try the [toio Playground for Unity and standalone Quest 3 / 3S](quest_playground.md) to work with a ready-made scene, edit paths and record sessions.
+
 ## Development Overview
 
 ### [1] Setup

@@ -56,7 +56,9 @@ namespace toio.Playground
             Cube.standardIdCallback.AddListener(Listener, OnLost);
             Cube.buttonCallback.AddListener(Listener, OnButton);
             Cube.collisionCallback.AddListener(Listener, OnCollisionDetected);
-            if (!replaying) IsPressed = Cube.isPressed;
+            // A stationary cube can report its position before the user assigns its role.
+            HasPosition = Cube.isGrounded && manager.board.Rect.Contains(new Vector2Int(Cube.x, Cube.y));
+            if (!replaying) ApplyPose(Cube.pos, Cube.angle, HasPosition, Cube.isPressed);
             SetColor(color);
             onConnected.Invoke();
         }

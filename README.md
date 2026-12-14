@@ -2,6 +2,8 @@
 
 > **Switch Language:** | `日本語` | [`English`](README_EN.md)
 
+**研究用サンプル**　[Playground シーン](toio-sdk-unity/Assets/ToioPlayground/Playground.unity) を開いて再生すると、2 台のキューブをシミュレータで操作できます。[Quest 3 / 3S 単体での使い方（英語）](docs_EN/quest_playground.md) もご覧ください。
+
 ## 概要
 
 **toio SDK for Unity** は、Unity で toio™コア キューブ（以降キューブ）を制御するための開発環境です。

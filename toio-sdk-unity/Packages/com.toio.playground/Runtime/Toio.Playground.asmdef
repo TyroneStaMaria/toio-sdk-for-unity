@@ -1,0 +1,13 @@
+{
+  "name": "Toio.Playground",
+  "rootNamespace": "toio.Playground",
+  "references": [
+    "toio-sdk-scripts",
+    "UniTask",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "versionDefines": [
+    { "name": "com.meta.xr.mrutilitykit", "expression": "210.0.0", "define": "TOIO_META_MRUK" }
+  ]
+}

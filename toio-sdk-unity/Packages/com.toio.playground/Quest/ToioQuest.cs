@@ -33,7 +33,9 @@ namespace toio.Playground
             quest.setup = setup;
             var cameraRig = Instantiate(setup.cameraRigPrefab, root.transform);
             quest.rig = cameraRig.GetComponent<OVRCameraRig>();
-            cameraRig.GetComponent<OVRManager>().isInsightPassthroughEnabled = true;
+            var manager = cameraRig.GetComponent<OVRManager>();
+            manager.trackingOriginType = OVRManager.TrackingOrigin.FloorLevel;
+            manager.isInsightPassthroughEnabled = true;
             cameraRig.AddComponent<OVRPassthroughLayer>(); // v210 uses an underlay.
             quest.left = quest.CreateHand(OVRHand.Hand.HandLeft);
             quest.right = quest.CreateHand(OVRHand.Hand.HandRight);

@@ -1,0 +1,6 @@
+{
+  "name": "Toio.Playground.Editor",
+  "rootNamespace": "toio.Playground.Editor",
+  "includePlatforms": ["Editor"],
+  "references": ["Toio.Playground", "toio-sdk-scripts", "UniTask", "UnityEngine.UI"]
+}
