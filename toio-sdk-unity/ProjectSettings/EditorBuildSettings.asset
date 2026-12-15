@@ -5,8 +5,15 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/toio-sdk/Tutorials/1.Basic/0.BasicScene/0.BasicScene.unity
     guid: e6ea298340acd41fd8971c8ed14186c5
-  m_configObjects: {}
+  - enabled: 1
+    path: Assets/ToioPlayground/Playground.unity
+    guid: e51ca3fffa9ce664193a9350cb65daa9
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 2c6624c2cdc6b2c4d8e2d08ece2c255d,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: e0bf1cd0546d8224596c354fda90d3ef,
+      type: 2}
   m_UseUCBPForAssetBundles: 0

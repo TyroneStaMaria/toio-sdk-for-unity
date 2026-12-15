@@ -1,0 +1,10 @@
+# ninja log v5
+73	3370	8189564897163036	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	d3318c4060892d1e
+91	3389	8189564897082637	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	fe623bb19ae4d907
+19	3423	8189564897848504	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	7df8054e23149ef9
+128	3465	8189564898297809	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	33bf54109c7e3a96
+56	3588	8189564899585610	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	9898d018a2d28960
+149	4012	8189564903869655	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	78970751c2653f2a
+107	4031	8189564904015444	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	e514454d6873c680
+1	4230	8189564905960864	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e620d9e579a05c2b
+4230	4506	8189564908648782	C:/Users/Tyrone/Desktop/toio-sdk-for-unity/toio-sdk-unity/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/655b1s5n/obj/arm64-v8a/libgame.so	ec905274e12f4dd0
